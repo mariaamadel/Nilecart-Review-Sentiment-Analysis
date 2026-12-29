@@ -1,4 +1,4 @@
-# NileCart Sentiment Analysis POC
+# Nilecart Sentiment Analysis Poc
 
 Sentiment analysis proof of concept that sorts customer reviews by urgency so angry ones reach the support team first.
 
