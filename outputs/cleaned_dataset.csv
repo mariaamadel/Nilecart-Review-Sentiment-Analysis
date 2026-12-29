@@ -1,0 +1,26 @@
+review_id,cleaned_tokens,extracted_entities
+1001,delivery cairo super fast get new samsung phone perfect condition thank nilecart,ORGANIZATION:Samsung; ORGANIZATION:NileCart
+1002,phone arrive break alexandria call customer service three days no answer worst white friday experience,GPE:Alexandria
+1003,okay price quality average delivery take days giza,GPE:Giza
+1004,amaze deal consumer electronics snag great laptop courier even help carry apartment maadi,GPE:Maadi
+1005,order dress local fashion brand receive wrong size pay return ship mansoura ridiculous,GPE:Mansoura
+1006,best price egypt buy smartwatch egp work flawlessly,GPE:Egypt; ORGANIZATION:EGP
+1007,box slightly dent arrive heliopolis blender inside seem work fine,GPE:Heliopolis
+1008,delay ship cairo need power bank trip come two weeks late,GPE:Cairo
+1009,love cotton shirt authentic egyptian cotton fit perfectly order nilecart,GPE:Egyptian; ORGANIZATION:NileCart
+1010,terrible customer experience headphones clearly use app keep crash try request refund,
+1011,standard service nothing special nothing bad package arrive time zamalek,GPE:Zamalek
+1012,white friday sales crazy save egp new game rig fast delivery new cairo,GPE:New Cairo
+1013,driver get lose tanta blame not give clear directions tv box scratch,GPE:Tanta
+1014,excellent package glass perfume bottle nicely arrive safely aswan,GPE:Aswan
+1015,receive shoe color slightly darker picture app keep anyway,
+1016,customer support helpful need change delivery address alexandria last minute,GPE:Alexandria
+1017,buy microwave flash sale spark first time plug extremely dangerous,
+1018,delivery reschedule twice courier sheikh zayed product describe,GPE:Sheikh Zayed
+1019,get regional fashion items exactly promise nilecart shop app local brand,
+1020,miss accessories phone box support ticket still open days frustrate experience,
+1021,iron work fine cable bite short delivery mohandeseen within estimate window,
+1022,absolutely love new jacket quality exceed expectations arrive time winter,
+1023,horrible experience credit card charge twice nobody respond email,
+1024,buy generic phone cover egp job nothing fancy,
+1025,courier polite wait check electronics leave five star,

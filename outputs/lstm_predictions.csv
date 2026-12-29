@@ -1,0 +1,26 @@
+review_id,review_text,true_label,predicted_label,confidence,split
+1001,The delivery to Cairo was super fast. Got my new Samsung phone in perfect condition. Thanks NileCart!,Positive,Positive,0.9993,train
+1002,Phone arrived broken in Alexandria. I've been calling customer service for three days with no answer. Worst White Friday experience.,Negative,Negative,0.9996,train
+1003,"The t-shirt is okay for the price. Quality is average, delivery took about 3 days to Giza.",Neutral,Neutral,0.9963,train
+1004,Amazing deals on consumer electronics! Snagged a great laptop and the courier even helped carry it up to my apartment in Maadi.,Positive,Positive,0.9994,train
+1005,Ordered a dress from a local fashion brand but received the wrong size. Now I have to pay for return shipping from Mansoura? Ridiculous.,Negative,Negative,0.999,train
+1006,Best prices in Egypt. I bought a smartwatch for 2000 EGP and it works flawlessly.,Positive,Negative,0.9991,test
+1007,"Box was slightly dented when it arrived in Heliopolis, but the blender inside seems to work fine.",Neutral,Neutral,0.6921,validation
+1008,Delayed shipping to Cairo. I needed this power bank for my trip and it came two weeks late.,Negative,Negative,0.9992,train
+1009,Loved the cotton shirts! Authentic Egyptian cotton and fits perfectly. Will order again from NileCart.,Positive,Positive,0.8935,validation
+1010,Terrible customer experience. My headphones were clearly used and the app keeps crashing when I try to request a refund.,Negative,Negative,0.9991,test
+1011,"Standard service. Nothing special, nothing bad. Package arrived on time in Zamalek.",Neutral,Negative,0.9973,test
+1012,White Friday sales were crazy! I saved over 5000 EGP on my new gaming rig. Fast delivery to New Cairo.,Positive,Negative,0.9991,test
+1013,Driver got lost in Tanta and blamed me for not giving clear directions. The TV box was scratched.,Negative,Negative,0.4997,validation
+1014,Excellent packaging. The glass perfume bottles were bubble-wrapped nicely. Arrived safely in Aswan.,Positive,Positive,0.9992,train
+1015,"I received the shoes, but the color is slightly darker than the pictures on the app. Keeping them anyway.",Neutral,Neutral,0.9961,train
+1016,Customer support was very helpful when I needed to change my delivery address in Alexandria at the last minute.,Positive,Positive,0.999,train
+1017,I bought a microwave during the flash sale and it sparked the first time I plugged it in. Extremely dangerous!,Negative,Negative,0.9992,train
+1018,"Delivery was rescheduled twice by the courier in Sheikh Zayed, but the product itself is as described.",Neutral,Neutral,0.9969,train
+1019,Got my regional fashion items exactly as promised. NileCart is my go-to shopping app now for local brands.,Positive,Neutral,0.974,validation
+1020,Missing accessories in the phone box. Support ticket is still open after 10 days. Frustrating experience.,Negative,Negative,0.994,test
+1021,The iron works fine but the cable is a bit short. Delivery to Mohandeseen was within the estimated window.,Neutral,Neutral,0.9969,train
+1022,Absolutely love the new jacket! The quality exceeded my expectations and it arrived just in time for winter.,Positive,Positive,0.9994,train
+1023,Horrible experience. My credit card was charged twice and nobody is responding to my emails.,Negative,Negative,0.9992,train
+1024,"Bought a generic phone cover for 150 EGP. It does the job, nothing fancy.",Neutral,Neutral,0.746,validation
+1025,The courier was very polite and waited for me to check the electronics before leaving. Five stars!,Positive,Positive,0.9991,train
